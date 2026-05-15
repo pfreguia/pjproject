@@ -195,7 +195,8 @@
       <PreprocessorDefinitions>_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;..\..\third_party\opus\lib\$(Platform)\$(Configuration)\opus.lib;..\..\third_party\bcg729\lib\$(Platform)\$(Configuration)\bcg729.lib;..\..\third_party\openssl-3.0.20\x86\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x86\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-win32/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug-Dynamic|Win32'">
@@ -205,7 +206,8 @@
       <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;..\..\third_party\opus\lib\$(Platform)\$(Configuration)\opus.lib;..\..\third_party\bcg729\lib\$(Platform)\$(Configuration)\bcg729.lib;..\..\third_party\openssl-3.0.20\x86\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x86\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-win32/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
@@ -218,7 +220,7 @@
       <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;..\..\third_party\opus\lib\$(Platform)\$(Configuration)\opus.lib;..\..\third_party\bcg729\lib\$(Platform)\$(Configuration)\bcg729.lib;..\..\third_party\openssl-3.0.20\x64\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x64\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-x64/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
       <TargetMachine>MachineX64</TargetMachine>
     </Link>
   </ItemDefinitionGroup>
@@ -232,7 +234,7 @@
       <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;..\..\third_party\opus\lib\$(Platform)\$(Configuration)\opus.lib;..\..\third_party\bcg729\lib\$(Platform)\$(Configuration)\bcg729.lib;..\..\third_party\openssl-3.0.20\x64\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x64\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-x64/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
       <TargetMachine>MachineX64</TargetMachine>
     </Link>
   </ItemDefinitionGroup>
@@ -244,7 +246,7 @@
       <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;..\..\third_party\opus\lib\$(Platform)\$(Configuration)\opus.lib;..\..\third_party\bcg729\lib\$(Platform)\$(Configuration)\bcg729.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug-Dynamic|ARM64'">
@@ -255,7 +257,7 @@
       <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;..\..\third_party\opus\lib\$(Platform)\$(Configuration)\opus.lib;..\..\third_party\bcg729\lib\$(Platform)\$(Configuration)\bcg729.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
@@ -264,7 +266,8 @@
       <PreprocessorDefinitions>_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;..\..\third_party\opus\lib\$(Platform)\$(Configuration)\opus.lib;..\..\third_party\bcg729\lib\$(Platform)\$(Configuration)\bcg729.lib;..\..\third_party\openssl-3.0.20\x86\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x86\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-win32/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release-Dynamic|Win32'">
@@ -273,7 +276,8 @@
       <PreprocessorDefinitions>_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;..\..\third_party\opus\lib\$(Platform)\$(Configuration)\opus.lib;..\..\third_party\bcg729\lib\$(Platform)\$(Configuration)\bcg729.lib;..\..\third_party\openssl-3.0.20\x86\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x86\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-win32/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -285,7 +289,7 @@
       <PreprocessorDefinitions>_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;..\..\third_party\opus\lib\$(Platform)\$(Configuration)\opus.lib;..\..\third_party\bcg729\lib\$(Platform)\$(Configuration)\bcg729.lib;..\..\third_party\openssl-3.0.20\x64\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x64\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-x64/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
       <TargetMachine>MachineX64</TargetMachine>
     </Link>
   </ItemDefinitionGroup>
@@ -298,7 +302,7 @@
       <PreprocessorDefinitions>_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;..\..\third_party\opus\lib\$(Platform)\$(Configuration)\opus.lib;..\..\third_party\bcg729\lib\$(Platform)\$(Configuration)\bcg729.lib;..\..\third_party\openssl-3.0.20\x64\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x64\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-x64/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
       <TargetMachine>MachineX64</TargetMachine>
     </Link>
   </ItemDefinitionGroup>
@@ -309,7 +313,7 @@
       <PreprocessorDefinitions>_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;..\..\third_party\opus\lib\$(Platform)\$(Configuration)\opus.lib;..\..\third_party\bcg729\lib\$(Platform)\$(Configuration)\bcg729.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release-Dynamic|ARM64'">
@@ -319,7 +323,7 @@
       <PreprocessorDefinitions>_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
     </ClCompile>
     <Link>
-      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;..\..\third_party\opus\lib\$(Platform)\$(Configuration)\opus.lib;..\..\third_party\bcg729\lib\$(Platform)\$(Configuration)\bcg729.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>

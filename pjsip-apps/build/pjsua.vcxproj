@@ -399,7 +399,8 @@
       <PrecompiledHeaderOutputFile />
     </ClCompile>
     <Link>
-      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;../../third_party/opus/lib\$(Platform)/$(Configuration)/opus.lib;../../third_party/bcg729/lib\$(Platform)/$(Configuration)/bcg729.lib;..\..\third_party\openssl-3.0.20\x86\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x86\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-win32/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|ARM'">
@@ -420,7 +421,7 @@
       <PrecompiledHeaderOutputFile />
     </ClCompile>
     <Link>
-      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;../../third_party/opus/lib\$(Platform)/$(Configuration)/opus.lib;../../third_party/bcg729/lib\$(Platform)/$(Configuration)/bcg729.lib;..\..\third_party\openssl-3.0.20\x64\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x64\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-x64/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
       <TargetMachine>MachineX64</TargetMachine>
     </Link>
   </ItemDefinitionGroup>
@@ -443,8 +444,9 @@
       <PrecompiledHeaderOutputFile />
     </ClCompile>
     <Link>
-      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;../../third_party/opus/lib\$(Platform)/$(Configuration)/opus.lib;../../third_party/bcg729/lib\$(Platform)/$(Configuration)/bcg729.lib;..\..\third_party\openssl-3.0.20\x86\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x86\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-win32/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
       <IgnoreSpecificDefaultLibraries Condition="'$(API_Family)'=='WinDesktop'">msvcrt.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|ARM'">
@@ -466,7 +468,7 @@
       <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
     </ClCompile>
     <Link>
-      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;../../third_party/opus/lib\$(Platform)/$(Configuration)/opus.lib;../../third_party/bcg729/lib\$(Platform)/$(Configuration)/bcg729.lib;..\..\third_party\openssl-3.0.20\x64\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x64\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-x64/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
       <IgnoreSpecificDefaultLibraries>msvcrt.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
       <TargetMachine>MachineX64</TargetMachine>
     </Link>
@@ -492,7 +494,8 @@
       <PrecompiledHeaderOutputFile />
     </ClCompile>
     <Link>
-      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;../../third_party/opus/lib\$(Platform)/$(Configuration)/opus.lib;../../third_party/bcg729/lib\$(Platform)/$(Configuration)/bcg729.lib;..\..\third_party\openssl-3.0.20\x86\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x86\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-win32/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug-Static|ARM'">
@@ -514,7 +517,7 @@
       <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
     </ClCompile>
     <Link>
-      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;../../third_party/opus/lib\$(Platform)/$(Configuration)/opus.lib;../../third_party/bcg729/lib\$(Platform)/$(Configuration)/bcg729.lib;..\..\third_party\openssl-3.0.20\x64\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x64\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-x64/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
       <TargetMachine>MachineX64</TargetMachine>
     </Link>
   </ItemDefinitionGroup>
@@ -538,7 +541,8 @@
       <PrecompiledHeaderOutputFile />
     </ClCompile>
     <Link>
-      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;../../third_party/opus/lib\$(Platform)/$(Configuration)/opus.lib;../../third_party/bcg729/lib\$(Platform)/$(Configuration)/bcg729.lib;..\..\third_party\openssl-3.0.20\x86\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x86\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-win32/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release-Dynamic|ARM'">
@@ -559,7 +563,7 @@
       <PrecompiledHeaderOutputFile />
     </ClCompile>
     <Link>
-      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;../../third_party/opus/lib\$(Platform)/$(Configuration)/opus.lib;../../third_party/bcg729/lib\$(Platform)/$(Configuration)/bcg729.lib;..\..\third_party\openssl-3.0.20\x64\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x64\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-x64/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
       <TargetMachine>MachineX64</TargetMachine>
     </Link>
   </ItemDefinitionGroup>
@@ -582,7 +586,8 @@
       <PrecompiledHeaderOutputFile />
     </ClCompile>
     <Link>
-      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;../../third_party/opus/lib\$(Platform)/$(Configuration)/opus.lib;../../third_party/bcg729/lib\$(Platform)/$(Configuration)/bcg729.lib;..\..\third_party\openssl-3.0.20\x86\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x86\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-win32/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug-Dynamic|ARM'">
@@ -604,7 +609,7 @@
       <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
     </ClCompile>
     <Link>
-      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;../../third_party/opus/lib\$(Platform)/$(Configuration)/opus.lib;../../third_party/bcg729/lib\$(Platform)/$(Configuration)/bcg729.lib;..\..\third_party\openssl-3.0.20\x64\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x64\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-x64/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
       <TargetMachine>MachineX64</TargetMachine>
     </Link>
   </ItemDefinitionGroup>
@@ -628,7 +633,8 @@
       <PrecompiledHeaderOutputFile />
     </ClCompile>
     <Link>
-      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;../../third_party/opus/lib\$(Platform)/$(Configuration)/opus.lib;../../third_party/bcg729/lib\$(Platform)/$(Configuration)/bcg729.lib;..\..\third_party\openssl-3.0.20\x86\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x86\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-win32/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-win32/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release-Static|ARM'">
@@ -649,7 +655,7 @@
       <PrecompiledHeaderOutputFile />
     </ClCompile>
     <Link>
-      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies Condition="'$(API_Family)'=='WinDesktop'">Iphlpapi.lib;dsound.lib;dxguid.lib;netapi32.lib;mswsock.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;ole32.lib;user32.lib;gdi32.lib;advapi32.lib;../../third_party/opus/lib\$(Platform)/$(Configuration)/opus.lib;../../third_party/bcg729/lib\$(Platform)/$(Configuration)/bcg729.lib;..\..\third_party\openssl-3.0.20\x64\lib\libcrypto.lib;..\..\third_party\openssl-3.0.20\x64\lib\libssl.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avcodec.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avformat.lib;../../third_party/ffmpeg-8.1.1-x64/lib/avutil.lib;../../third_party/ffmpeg-8.1.1-x64/lib/swscale.lib;%(AdditionalDependencies);../../third_party/SDL2-2.32.10/lib/$(PlatformTarget)/SDL2.lib</AdditionalDependencies>
       <TargetMachine>MachineX64</TargetMachine>
     </Link>
   </ItemDefinitionGroup>

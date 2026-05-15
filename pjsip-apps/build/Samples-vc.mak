@@ -2,10 +2,19 @@
 LIBEXT = .lib
 
 !if "$(ARCH)" == "win64"
+
+PLATFORM = x64
+PLATFORM_ALT = x64
 TARGET = x86_64-x64-vc$(VC_VER)-$(BUILD_MODE)
 TARGET_FLAGS = /DPJ_WIN64=1 /DPJ_M_X86_64=1 
 !elseif "$(ARCH)" == "win32"
-
+PLATFORM = Win32
+PLATFORM_ALT = x86
+TARGET = i386-win32-vc$(VC_VER)-$(BUILD_MODE)
+TARGET_FLAGS = /DPJ_WIN32=1 /DPJ_M_I386=1
+!elseif "$(ARCH)" == "win32s"
+PLATFORM = Win32
+PLATFORM_ALT = x86
 TARGET = i386-win32-vc$(VC_VER)-$(BUILD_MODE)
 TARGET_FLAGS = /DPJ_WIN32=1 /DPJ_M_I386=1
 !elseif "$(ARCH)" == "ARM64"
@@ -48,9 +57,22 @@ BASECLASSES_LIB = ..\..\third_party\lib\libbaseclasses-$(TARGET)$(LIBEXT)
 YUV_LIB = ..\..\third_party\lib\libyuv-$(TARGET)$(LIBEXT)
 WEBRTC_LIB = ..\..\third_party\lib\libwebrtc-$(TARGET)$(LIBEXT)
 
+OPUS_LIB = ..\..\third_party\opus\lib\$(PLATFORM)\$(BUILD_MODE)\opus$(LIBEXT)
+BCG729_LIB = ..\..\third_party\bcg729\lib\$(PLATFORM)\$(BUILD_MODE)\bcg729$(LIBEXT)
+LIBCRYPTO_LIB = ..\..\third_party\openssl-3.0.20\$(PLATFORM_ALT)\lib\libcrypto$(LIBEXT)
+LIBSSL_LIB = ..\..\third_party\openssl-3.0.20\$(PLATFORM_ALT)\lib\libssl$(LIBEXT)
+AVCODEC_LIB = ..\..\third_party\ffmpeg-8.1.1-$(PLATFORM)\lib\avcodec$(LIBEXT)
+AVFORMAT_LIB = ..\..\third_party\ffmpeg-8.1.1-$(PLATFORM)\lib\avformat$(LIBEXT)
+AVUTIL_LIB = ..\..\third_party\ffmpeg-8.1.1-$(PLATFORM)\lib\avutil$(LIBEXT)
+SWSCALE_LIB = ..\..\third_party\ffmpeg-8.1.1-$(PLATFORM)\lib\swscale$(LIBEXT)
+SDL2_LIB = ..\..\third_party\SDL2-2.32.10\lib\$(PLATFORM_ALT)\SDL2$(LIBEXT)
+
 THIRD_PARTY_LIBS = $(GSM_LIB) $(ILBC_LIB) $(RESAMPLE_LIB) \
 		   $(SPEEX_LIB) $(SRTP_LIB) $(G7221_LIB) $(BASECLASSES_LIB) \
-		   $(YUV_LIB) $(WEBRTC_LIB)
+		   $(YUV_LIB) $(WEBRTC_LIB) $(OPUS_LIB) $(BCG729_LIB) \
+		   $(LIBCRYPTO_LIB) $(LIBSSL_LIB) $(AVCODEC_LIB) \
+		   $(AVFORMAT_LIB) $(AVUTIL_LIB) $(SWSCALE_LIB) \
+		   $(SDL2_LIB)
 
 LIBS = $(PJSUA_LIB_LIB) $(PJSIP_UA_LIB) $(PJSIP_SIMPLE_LIB) \
 	  $(PJSIP_LIB) $(PJMEDIA_CODEC_LIB) $(PJMEDIA_AUDIODEV_LIB) \
