@@ -682,6 +682,7 @@
     <ClCompile Include="..\src\pjmedia-videodev\ffmpeg_dev.c" />
     <ClCompile Include="..\src\pjmedia-videodev\sdl_dev.c" />
     <ClCompile Include="..\src\pjmedia-videodev\videodev.c" />
+    <ClCompile Include="..\src\pjmedia-videodev\win_gdi_dev.c" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\include\pjmedia-videodev\avi_dev.h" />

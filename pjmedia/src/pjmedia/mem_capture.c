@@ -127,8 +127,8 @@ PJ_DEF(pj_status_t) pjmedia_mem_capture_set_eof_cb( pjmedia_port *port,
     PJ_ASSERT_RETURN(port->info.signature == SIGNATURE,
                      PJ_EINVALIDOP);
 
-    PJ_LOG(1, (THIS_FILE, "pjmedia_mem_capture_set_eof_cb() is deprecated. "
-               "Use pjmedia_mem_capture_set_eof_cb2() instead."));
+ //   PJ_LOG(1, (THIS_FILE, "pjmedia_mem_capture_set_eof_cb() is deprecated. " PIERO
+ //              "Use pjmedia_mem_capture_set_eof_cb2() instead."));
 
     rec = (struct mem_rec*) port;
     rec->user_data = user_data;
@@ -302,10 +302,17 @@ static pj_status_t rec_on_destroy(pjmedia_port *this_port)
         rec->subscribed = PJ_FALSE;
     }
 
-    if(rec->cb && PJ_FALSE == rec->eof) {
-        rec->eof = PJ_TRUE;
-        (*rec->cb)(this_port, rec->user_data);
-    }
+    /* PIERO: Non richiamare rec->cb in distruzione.
+     * Il consumatore accetta solo frame completi, già consegnati da
+     * rec_put_frame().
+     * La cosa più importante è evitando di richiamare la callback si evita di
+     * dereferenziare user_data e buffer appartenenti a un pool esterno che
+     * potrebbe essere già stato liberato.
+     */
+    //if(rec->cb && PJ_FALSE == rec->eof) {
+    //    rec->eof = PJ_TRUE; Istruzione eliminata da PIERO
+    //    (*rec->cb)(this_port, rec->user_data);
+    //}
 
     if (rec->pool)
         pj_pool_safe_release(&rec->pool);

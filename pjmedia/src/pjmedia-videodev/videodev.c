@@ -42,6 +42,11 @@ pjmedia_vid_dev_factory* pjmedia_metal_factory(pj_pool_factory *pf);
 pjmedia_vid_dev_factory* pjmedia_sdl_factory(pj_pool_factory *pf);
 #endif
 
+#if PJMEDIA_VIDEO_DEV_HAS_WINGDI
+pjmedia_vid_dev_factory *pjmedia_wingdi_factory(pj_pool_factory *pf);
+#endif
+
+
 #if PJMEDIA_VIDEO_DEV_HAS_FFMPEG
 pjmedia_vid_dev_factory* pjmedia_ffmpeg_factory(pj_pool_factory *pf);
 #endif
@@ -118,6 +123,9 @@ PJ_DEF(pj_status_t) pjmedia_vid_dev_subsys_init(pj_pool_factory *pf)
 #endif
 #if PJMEDIA_VIDEO_DEV_HAS_SDL
     vid_subsys->drv[vid_subsys->drv_cnt++].create = &pjmedia_sdl_factory;
+#endif
+#if PJMEDIA_VIDEO_DEV_HAS_WINGDI
+    vid_subsys->drv[vid_subsys->drv_cnt++].create = &pjmedia_wingdi_factory;
 #endif
 #if PJMEDIA_VIDEO_DEV_HAS_ANDROID
     vid_subsys->drv[vid_subsys->drv_cnt++].create = &pjmedia_and_factory;

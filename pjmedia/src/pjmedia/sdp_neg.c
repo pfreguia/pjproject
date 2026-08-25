@@ -868,7 +868,7 @@ static pj_status_t process_m_answer( pj_pool_t *pool,
             /* Find matching answer */
             pt = pj_strtoul(fmt);
 
-            if (pt < 96) {
+            if (pt < 96 || pj_stricmp2(fmt, "t38") == 0) {
                 for (j=0; j<answer->desc.fmt_count; ++j) {
                     if (pj_strcmp(fmt, &answer->desc.fmt[j])==0)
                         break;

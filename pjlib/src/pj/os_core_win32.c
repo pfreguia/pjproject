@@ -1613,7 +1613,7 @@ PJ_DEF(pj_status_t) pj_event_create( pj_pool_t *pool,
     return PJ_SUCCESS;
 }
 
-static pj_status_t pj_event_wait_for(pj_event_t *event, unsigned timeout)
+PJ_DEF(pj_status_t) pj_event_wait_for(pj_event_t *event, unsigned timeout)
 {
     DWORD result;
 

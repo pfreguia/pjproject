@@ -2812,20 +2812,20 @@ static pj_status_t get_frame(pjmedia_port *this_port,
                                      status));
                 conf_port->rx_setting = PJMEDIA_PORT_DISABLE;
                  */
-                conf_port->rx_level = 0;
+                //conf_port->rx_level = 0; PIERO
                 continue;
             }
 
             /* Check that the port is not removed when we call get_frame() */
             if (conf->ports[i] == NULL) {
-                conf_port->rx_level = 0;
+                //conf_port->rx_level = 0; PIERO
                 continue;
             }
                 
 
             /* Ignore if we didn't get any frame */
             if (frame_type != PJMEDIA_FRAME_TYPE_AUDIO) {
-                conf_port->rx_level = 0;
+                //conf_port->rx_level = 0; PIERO
                 continue;
             }           
         }

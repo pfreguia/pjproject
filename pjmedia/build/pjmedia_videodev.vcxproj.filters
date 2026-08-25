@@ -35,6 +35,9 @@
     <ClCompile Include="..\src\pjmedia-videodev\videodev.c">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="..\src\pjmedia-videodev\win_gdi_dev.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\include\pjmedia-videodev\avi_dev.h">
